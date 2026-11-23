@@ -1,0 +1,47 @@
+[fold0_batch] events=65,340 attack=10,000 windows=6,534 anchor tx planned=6,534 ({'batch': 6534})
+[fold0_batch] dataset span 14.49 h -> replay ~14.5 min at 60.0x
+  16 fresh writer accounts registered
+  sent 0/6,534  included so far 0  behind schedule 0.0s  retries 0  rebroadcasts 0
+  sent 2,000/6,534  included so far 1,788  behind schedule 2.1s  retries 0  rebroadcasts 0
+  watcher: BlockNotFound Block with id: '0xc22' not found.
+  sent 4,000/6,534  included so far 3,981  behind schedule 0.1s  retries 0  rebroadcasts 0
+  sent 6,000/6,534  included so far 5,934  behind schedule 0.6s  retries 0  rebroadcasts 0
+[fold0_batch] all 6,534 tx sent in 14.5 min; waiting for inclusion ...
+{
+  "tag": "fold0_batch",
+  "run_id": 1792355995,
+  "fold": 0,
+  "policy": "batch",
+  "c": 0.1,
+  "R": 1,
+  "speed": 60.0,
+  "events": 65340,
+  "attack_events": 10000,
+  "tx": 6534,
+  "tx_ok": 6230,
+  "tx_failed_or_missing": 304,
+  "gas_total": 344397044.0,
+  "gas_by_mode": {
+    "batch": 344397044.0
+  },
+  "tx_by_mode": {
+    "batch": 6534
+  },
+  "gas_per_tx_mean": 55280.42439807384,
+  "confirm_s_mean": 2.7483229454336526,
+  "confirm_s_median": 2.6274102926254272,
+  "confirm_s_p95": 4.970577478408813,
+  "confirm_s_max": 6.135776042938232,
+  "attack_per_event_cov": 0.0,
+  "attack_vw_mean": 24.552988393092157,
+  "attack_vw_median": 3.3605412244796753,
+  "attack_vw_p95": 123.48572182655334,
+  "attack_vw_max": 303.07631254196167,
+  "attack_wait_mean": 21.8455,
+  "confirm_fallback_tx": 0,
+  "send_retries": 0,
+  "rebroadcasts": 0,
+  "send_delay_s_mean": 0.37246582801458045,
+  "send_delay_s_p95": 1.1892577409744256,
+  "blocks": 175
+}

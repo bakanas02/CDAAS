@@ -1,0 +1,38 @@
+{
+  "tag": "fold0_cdaas_c0.1_R1_limit2000",
+  "run_id": 1792354046,
+  "fold": 0,
+  "policy": "cdaas",
+  "c": 0.1,
+  "R": 1,
+  "speed": 600.0,
+  "events": 2000,
+  "attack_events": 342,
+  "tx": 713,
+  "tx_ok": 713,
+  "tx_failed_or_missing": 0,
+  "gas_total": 39420578.0,
+  "gas_by_mode": {
+    "batch": 7904846,
+    "flush": 6634812,
+    "threat": 24880920
+  },
+  "tx_by_mode": {
+    "threat": 450,
+    "batch": 143,
+    "flush": 120
+  },
+  "gas_per_tx_mean": 55288.32819074334,
+  "confirm_s_mean": 4.794399218338569,
+  "confirm_s_median": 4.326784133911133,
+  "confirm_s_p95": 9.544117975234984,
+  "confirm_s_max": 11.277038812637329,
+  "attack_per_event_cov": 1.0,
+  "attack_vw_mean": 6.962554406004342,
+  "attack_vw_median": 4.23656702041626,
+  "attack_vw_p95": 9.959561097621917,
+  "attack_vw_max": 67.67682981491089,
+  "attack_wait_mean": 2.1052631578947367,
+  "confirm_fallback_tx": 0,
+  "blocks": 4
+}

@@ -1,0 +1,58 @@
+[fold0_cdaas_c0.1_R1] events=65,340 attack=10,000 windows=6,534 anchor tx planned=22,932 ({'threat': 13800, 'batch': 4712, 'flush': 4420})
+[fold0_cdaas_c0.1_R1] dataset span 14.49 h -> replay ~14.5 min at 60.0x
+  16 fresh writer accounts registered
+  sent 0/22,932  included so far 0  behind schedule 0.0s  retries 0
+  sent 2,000/22,932  included so far 1,789  behind schedule 4.3s  retries 0
+  sent 4,000/22,932  included so far 3,811  behind schedule 12.4s  retries 0
+  sent 6,000/22,932  included so far 5,529  behind schedule 4.3s  retries 0
+  watcher: BlockNotFound Block with id: '0xba9' not found.
+  sent 8,000/22,932  included so far 7,946  behind schedule 0.6s  retries 0
+  sent 10,000/22,932  included so far 9,990  behind schedule 0.1s  retries 0
+  sent 12,000/22,932  included so far 11,648  behind schedule 3.1s  retries 0
+  sent 14,000/22,932  included so far 13,718  behind schedule 1.4s  retries 0
+  sent 16,000/22,932  included so far 15,903  behind schedule 2.1s  retries 0
+  sent 18,000/22,932  included so far 17,926  behind schedule 0.5s  retries 0
+  sent 20,000/22,932  included so far 19,593  behind schedule 0.2s  retries 0
+  sent 22,000/22,932  included so far 21,907  behind schedule 0.4s  retries 0
+[fold0_cdaas_c0.1_R1] all 22,932 tx sent in 14.5 min; waiting for inclusion ...
+{
+  "tag": "fold0_cdaas_c0.1_R1",
+  "run_id": 1792355570,
+  "fold": 0,
+  "policy": "cdaas",
+  "c": 0.1,
+  "R": 1,
+  "speed": 60.0,
+  "events": 65340,
+  "attack_events": 10000,
+  "tx": 22932,
+  "tx_ok": 22407,
+  "tx_failed_or_missing": 525,
+  "gas_total": 1238880726.0,
+  "gas_by_mode": {
+    "batch": 255008390.0,
+    "flush": 239581858.0,
+    "threat": 744290478.0
+  },
+  "tx_by_mode": {
+    "threat": 13800,
+    "batch": 4712,
+    "flush": 4420
+  },
+  "gas_per_tx_mean": 55289.89717498996,
+  "confirm_s_mean": 4.853099329234958,
+  "confirm_s_median": 3.784738063812256,
+  "confirm_s_p95": 12.979682099819184,
+  "confirm_s_max": 25.6491379737854,
+  "attack_per_event_cov": 0.9958,
+  "attack_vw_mean": 8.069385301876068,
+  "attack_vw_median": 3.948914647102356,
+  "attack_vw_p95": 18.67562390565861,
+  "attack_vw_max": 242.8972613811493,
+  "attack_wait_mean": 3.2387,
+  "confirm_fallback_tx": 0,
+  "send_retries": 0,
+  "send_delay_s_mean": 2.7318950993279065,
+  "send_delay_s_p95": 11.612680673599247,
+  "blocks": 175
+}

@@ -1,0 +1,5 @@
+run,events,attack events,anchor tx,tx ok,gas total (M),gas saving vs per-event,attack events anchored per-event,attack wait mean (s),confirm median / p95 (s),attack VW mean (s),attack VW median (s),attack VW p95 (s),attack VW max (s),TDR after anchoring
+Static batch (fold 0),65340,10000,6534,6534.0,361.2,90.0%,0.0%,21.8,2.6 / 5.0,24.6,3.4,123.5,303.1,100.0%
+"CDAAS (fold 0, quiet)",65340,10000,22932,22932.0,1267.9,64.9%,99.6%,3.2,3.8 / 13.0,8.1,3.9,18.7,242.9,100.0%
+"CDAAS (fold 1, WARN burst, chain saturated)",65340,10000,52344,52344.0,2894.2,19.9%,99.9%,1.9,122.6 / 234.3,133.7,133.2,237.7,384.0,100.0%
+Static per-event (computed),65340,10000,65340,,3612.6,0.0%,100.0%,0.0,,,,,,

@@ -1,0 +1,33 @@
+[fold1_cdaas_c0.1_R1] events=65,340 attack=10,000 windows=6,534 anchor tx planned=52,344 ({'threat': 41810, 'flush': 9090, 'batch': 1444})
+[fold1_cdaas_c0.1_R1] dataset span 14.35 h -> replay ~14.4 min at 60.0x
+  16 fresh writer accounts registered
+  sent 0/52,344  included so far 0  behind schedule 0.0s  retries 0  rebroadcasts 0
+  watcher: BlockNotFound Block with id: '0xd30' not found.
+  sent 2,000/52,344  included so far 1,412  behind schedule 10.6s  retries 0  rebroadcasts 0
+  sent 4,000/52,344  included so far 3,449  behind schedule 37.8s  retries 0  rebroadcasts 0
+  sent 6,000/52,344  included so far 5,777  behind schedule 64.4s  retries 0  rebroadcasts 0
+  sent 8,000/52,344  included so far 7,814  behind schedule 81.6s  retries 0  rebroadcasts 0
+  sent 10,000/52,344  included so far 9,560  behind schedule 72.0s  retries 0  rebroadcasts 0
+  sent 12,000/52,344  included so far 11,597  behind schedule 93.2s  retries 0  rebroadcasts 0
+  sent 14,000/52,344  included so far 13,634  behind schedule 61.7s  retries 0  rebroadcasts 0
+  sent 16,000/52,344  included so far 15,671  behind schedule 73.6s  retries 0  rebroadcasts 0
+  sent 18,000/52,344  included so far 17,417  behind schedule 85.0s  retries 0  rebroadcasts 0
+  sent 20,000/52,344  included so far 19,745  behind schedule 106.2s  retries 0  rebroadcasts 0
+  sent 22,000/52,344  included so far 21,782  behind schedule 114.2s  retries 0  rebroadcasts 0
+  sent 24,000/52,344  included so far 23,528  behind schedule 122.3s  retries 0  rebroadcasts 0
+  watcher: BlockNotFound Block with id: '0xd85' not found.
+  sent 26,000/52,344  included so far 25,565  behind schedule 121.5s  retries 0  rebroadcasts 0
+  sent 28,000/52,344  included so far 27,244  behind schedule 146.6s  retries 0  rebroadcasts 0
+  sent 30,000/52,344  included so far 29,281  behind schedule 130.4s  retries 0  rebroadcasts 0
+  sent 32,000/52,344  included so far 31,609  behind schedule 153.7s  retries 0  rebroadcasts 0
+  sent 34,000/52,344  included so far 33,646  behind schedule 162.4s  retries 0  rebroadcasts 0
+  sent 36,000/52,344  included so far 35,392  behind schedule 173.8s  retries 0  rebroadcasts 0
+  sent 38,000/52,344  included so far 37,720  behind schedule 196.9s  retries 0  rebroadcasts 0
+  sent 40,000/52,344  included so far 39,466  behind schedule 198.2s  retries 0  rebroadcasts 0
+  sent 42,000/52,344  included so far 41,794  behind schedule 224.6s  retries 0  rebroadcasts 0
+  sent 44,000/52,344  included so far 43,540  behind schedule 238.8s  retries 0  rebroadcasts 0
+  sent 46,000/52,344  included so far 45,286  behind schedule 211.6s  retries 0  rebroadcasts 0
+  sent 48,000/52,344  included so far 47,614  behind schedule 142.6s  retries 0  rebroadcasts 0
+  sent 50,000/52,344  included so far 49,360  behind schedule 109.0s  retries 0  rebroadcasts 0
+  sent 52,000/52,344  included so far 51,688  behind schedule 38.4s  retries 0  rebroadcasts 0
+[fold1_cdaas_c0.1_R1] all 52,344 tx sent in 15.0 min; waiting for inclusion ...

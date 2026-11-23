@@ -1,0 +1,158 @@
+{
+  "roc_auc": 0.7288591455273699,
+  "pr_auc": 0.4837423388385529,
+  "n_estimators": 200,
+  "seed": 42,
+  "A_contamination_0.16": {
+    "threshold": 0.5239510871740753,
+    "TN": 4197,
+    "FP": 1053,
+    "FN": 465,
+    "TP": 819,
+    "accuracy": 0.7676767676767676,
+    "FPR": 0.20057142857142857,
+    "precision_attack": 0.4375,
+    "recall_attack": 0.6378504672897196,
+    "f1_attack": 0.5190114068441065,
+    "f1_normal": 0.8468523002421308,
+    "f1_weighted": 0.782428102641417,
+    "episodes": 327,
+    "episode_detection_rate": 0.9908256880733946,
+    "delay_windows_median": 0.0,
+    "delay_windows_mean": 0.691358024691358,
+    "recall_by_category": {
+      "Collection": {
+        "recall": 1.0,
+        "windows": 2
+      },
+      "CommandAndControl": {
+        "recall": 0.67,
+        "windows": 91
+      },
+      "CredentialAccess": {
+        "recall": 0.512,
+        "windows": 41
+      },
+      "DefenseEvasion": {
+        "recall": 0.846,
+        "windows": 13
+      },
+      "Discovery": {
+        "recall": 0.444,
+        "windows": 9
+      },
+      "Execution": {
+        "recall": 0.96,
+        "windows": 50
+      },
+      "Exfiltration": {
+        "recall": 0.505,
+        "windows": 101
+      },
+      "Exploit": {
+        "recall": 1.0,
+        "windows": 1
+      },
+      "Impact": {
+        "recall": 0.027,
+        "windows": 113
+      },
+      "InitialAccess": {
+        "recall": 0.63,
+        "windows": 624
+      },
+      "LateralMovement": {
+        "recall": 1.0,
+        "windows": 2
+      },
+      "Malware": {
+        "recall": 0.889,
+        "windows": 9
+      },
+      "SuspiciousActivity": {
+        "recall": 0.937,
+        "windows": 205
+      },
+      "UnwantedSoftware": {
+        "recall": 0.957,
+        "windows": 23
+      }
+    }
+  },
+  "B_val_tuned": {
+    "threshold": 0.6154131294380512,
+    "TN": 4783,
+    "FP": 467,
+    "FN": 567,
+    "TP": 717,
+    "accuracy": 0.8417508417508418,
+    "FPR": 0.08895238095238095,
+    "precision_attack": 0.6055743243243243,
+    "recall_attack": 0.5584112149532711,
+    "f1_attack": 0.5810372771474879,
+    "f1_normal": 0.9024528301886793,
+    "f1_weighted": 0.8392912798206215,
+    "episodes": 327,
+    "episode_detection_rate": 0.9571865443425076,
+    "delay_windows_median": 1.0,
+    "delay_windows_mean": 1.3833865814696487,
+    "recall_by_category": {
+      "Collection": {
+        "recall": 1.0,
+        "windows": 2
+      },
+      "CommandAndControl": {
+        "recall": 0.626,
+        "windows": 91
+      },
+      "CredentialAccess": {
+        "recall": 0.463,
+        "windows": 41
+      },
+      "DefenseEvasion": {
+        "recall": 0.769,
+        "windows": 13
+      },
+      "Discovery": {
+        "recall": 0.444,
+        "windows": 9
+      },
+      "Execution": {
+        "recall": 0.96,
+        "windows": 50
+      },
+      "Exfiltration": {
+        "recall": 0.356,
+        "windows": 101
+      },
+      "Exploit": {
+        "recall": 1.0,
+        "windows": 1
+      },
+      "Impact": {
+        "recall": 0.027,
+        "windows": 113
+      },
+      "InitialAccess": {
+        "recall": 0.518,
+        "windows": 624
+      },
+      "LateralMovement": {
+        "recall": 1.0,
+        "windows": 2
+      },
+      "Malware": {
+        "recall": 0.778,
+        "windows": 9
+      },
+      "SuspiciousActivity": {
+        "recall": 0.893,
+        "windows": 205
+      },
+      "UnwantedSoftware": {
+        "recall": 0.957,
+        "windows": 23
+      }
+    }
+  }
+}

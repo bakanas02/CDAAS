@@ -1,0 +1,41 @@
+{
+  "tag": "fold0_batch",
+  "run_id": 1792355995,
+  "fold": 0,
+  "policy": "batch",
+  "c": 0.1,
+  "R": 1,
+  "speed": 60.0,
+  "events": 65340,
+  "attack_events": 10000,
+  "tx": 6534,
+  "tx_ok": 6534,
+  "tx_failed_or_missing": 0,
+  "gas_total": 361202196.0,
+  "gas_by_mode": {
+    "batch": 361202196.0
+  },
+  "tx_by_mode": {
+    "batch": 6534
+  },
+  "gas_per_tx_mean": 55280.409550045915,
+  "confirm_s_mean": 2.748322953497703,
+  "confirm_s_median": 2.6274102926254272,
+  "confirm_s_p95": 4.970577478408813,
+  "confirm_s_max": 6.1357762813568115,
+  "attack_per_event_cov": 0.0,
+  "attack_vw_mean": 24.552988402867317,
+  "attack_vw_median": 3.360541343688965,
+  "attack_vw_p95": 123.48572182655334,
+  "attack_vw_max": 303.0763123035431,
+  "attack_wait_mean": 21.8455,
+  "confirm_fallback_tx": 0,
+  "send_retries": 0,
+  "rebroadcasts": 0,
+  "send_delay_s_mean": 0.37246582801458045,
+  "send_delay_s_p95": 1.1892577409744256,
+  "blocks": 175,
+  "tx_reverted": 0,
+  "tx_no_receipt": 0,
+  "repaired": true
+}

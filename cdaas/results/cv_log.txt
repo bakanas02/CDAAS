@@ -1,0 +1,29 @@
+normal HDFS lines: 1,938,097; WARN share overall: 0.104
+fold 0: WARN test=0.000 train=0.110 | AUC=0.997 | c=0.05: R=0.910 FPR=0.015 F1=0.925 | c=0.1: R=0.961 FPR=0.026 F1=0.930 | c=0.16: R=0.993 FPR=0.051 F1=0.903
+fold 1: WARN test=0.483 train=0.099 | AUC=0.956 | c=0.05: R=0.980 FPR=0.350 F1=0.579 | c=0.1: R=0.994 FPR=0.552 F1=0.473 | c=0.16: R=0.997 FPR=0.652 F1=0.432
+fold 2: WARN test=0.000 train=0.111 | AUC=0.997 | c=0.05: R=0.914 FPR=0.007 F1=0.941 | c=0.1: R=0.979 FPR=0.048 F1=0.901 | c=0.16: R=0.989 FPR=0.063 F1=0.881
+fold 3: WARN test=0.000 train=0.111 | AUC=0.997 | c=0.05: R=0.923 FPR=0.006 F1=0.948 | c=0.1: R=0.968 FPR=0.035 F1=0.919 | c=0.16: R=0.984 FPR=0.051 F1=0.900
+fold 4: WARN test=0.308 train=0.099 | AUC=0.992 | c=0.05: R=0.958 FPR=0.042 F1=0.898 | c=0.1: R=0.992 FPR=0.126 F1=0.788 | c=0.16: R=0.997 FPR=0.246 F1=0.660
+
+=== mean ± std over 5 folds ===
+roc_auc                0.988 ± 0.018
+pr_auc                 0.960 ± 0.057
+c0.05_recall           0.937 ± 0.031
+c0.05_FPR              0.084 ± 0.149
+c0.05_precision        0.828 ± 0.239
+c0.05_F1               0.858 ± 0.157
+c0.05_episodes         0.999 ± 0.001
+c0.1_recall            0.979 ± 0.015
+c0.1_FPR               0.157 ± 0.224
+c0.1_precision         0.715 ± 0.246
+c0.1_F1                0.802 ± 0.193
+c0.1_episodes          1.000 ± 0.000
+c0.16_recall           0.992 ± 0.005
+c0.16_FPR              0.213 ± 0.259
+c0.16_precision        0.644 ± 0.250
+c0.16_F1               0.755 ± 0.207
+c0.16_episodes         1.000 ± 0.000
+
+representative fold (WARN share closest to 0.104): fold 0
+[+] saved results/cv_folds.csv, cv_summary.csv, cv_choice.json
+[+] models/oracle.joblib + data/processed/test_stream.csv.gz now = fold 0 (input for step 9)

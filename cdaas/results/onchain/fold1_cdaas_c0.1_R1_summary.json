@@ -1,0 +1,40 @@
+{
+  "tag": "fold1_cdaas_c0.1_R1",
+  "run_id": 1792357650,
+  "fold": 1,
+  "policy": "cdaas",
+  "c": 0.1,
+  "R": 1,
+  "speed": 60.0,
+  "events": 65340,
+  "attack_events": 10000,
+  "tx": 52344,
+  "tx_ok": 52344,
+  "tx_failed_or_missing": 0,
+  "gas_total": 2894217010.5600004,
+  "gas_per_tx_mean": 55292.24,
+  "gas_sampled_receipts": 300,
+  "gas_by_mode": {
+    "batch": 79841994.56,
+    "flush": 502606461.59999996,
+    "threat": 2311768554.4
+  },
+  "tx_by_mode": {
+    "threat": 41810,
+    "flush": 9090,
+    "batch": 1444
+  },
+  "confirm_s_mean": 127.85599623230388,
+  "confirm_s_median": 122.58333325386047,
+  "confirm_s_p95": 234.34999990463257,
+  "confirm_s_max": 255.36666655540466,
+  "attack_per_event_cov": 0.9991,
+  "attack_vw_mean": 133.73832667639255,
+  "attack_vw_median": 133.18333339691162,
+  "attack_vw_p95": 237.7333333492279,
+  "attack_vw_max": 383.9500000476837,
+  "attack_wait_mean": 1.9449,
+  "blocks": 181,
+  "reconstructed_from_chain": true,
+  "note": "send times estimated from schedule (T0 = first anchor block ts - 1 s); confirm includes backlog"
+}

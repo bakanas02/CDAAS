@@ -1,0 +1,13 @@
+{
+  "tag": "fold0_batch",
+  "audit_verified": 6534,
+  "audit_total": 6534,
+  "tdr_overall": 1.0,
+  "tdr_by_scenario": {
+    "delete": 1.0,
+    "insert": 1.0,
+    "modify": 1.0,
+    "timeshift": 1.0
+  },
+  "trials": 2000
+}

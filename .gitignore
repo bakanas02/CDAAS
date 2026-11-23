@@ -1,0 +1,23 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+# raw data (see cdaas/data/README.md)
+cdaas/data/*
+!cdaas/data/README.md
+# secrets — never commit
+.key
+*.key
+nodekey
+accountPrivateKey
+accountKeystore
+accountPassword
+senders.json
+*_senders.json
+keys.ts
+# runtime
+besu-test-network/logs/
+*.bak
+*.jar
+.besuDevQuickstart.lock
